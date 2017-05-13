@@ -1,5 +1,5 @@
 Welcome to the Glia-Web-Client wiki!
-
+Feel free to browse each of the pages for short description of the following technologies and how they're used
 <h3> Overview of the system </h3>
 
 List of Technologies:
